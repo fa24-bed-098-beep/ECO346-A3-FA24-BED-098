@@ -36,4 +36,5 @@ Largest fall: Armenia (-13.32 percentage points)
 
 Focus country, Jordan: -5.08 percentage points
 
-Why the midpoint must be zero (80 words max): (yahan baad mein likhenge)
+Why the midpoint must be zero (80 words max): 
+The midpoint must be zero because zero means no change, so white should represent no change, with one colour for rises and another for falls. If the two sides of the scale are not equal in length, +5 and −5 would get colours of different darkness. This makes increases and decreases hard to compare fairly, so the map would be misleading and give a wrong impression.
