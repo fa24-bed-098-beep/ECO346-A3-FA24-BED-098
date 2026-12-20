@@ -5,3 +5,35 @@ Economies after removing aggregates: 217; with a 2023 value: 174
 Map units with a value: ISO_A3 = 141, ISO_A3_EH = 143, ADM0_A3 = 142
 Best key: ISO_A3_EH. Recoded unit: Kosovo (-99 to XKX). Final map units with a value: 144
 Focus country: Jordan (JOR). 2023 value: 9.03. It has a map unit.
+Why ISO_A3 misses two large countries, and why many map units still have no value:
+
+ISO_A3 misses France and Norway because their codes are -99, so they cannot match World Bank country codes. Using ISO_A3_EH fixes this, but 33 map units still have no value. Some countries, such as Cuba, Iran, Afghanistan, Syria and Greenland, are in the World Bank file but have no 2023 value. Others, like Somaliland and Northern Cyprus, are not in the World Bank list at all, and Antarctica has no data.
+
+## Question 2
+
+Share of total area (Antarctica excluded), %:
+
+| Continent | Web Mercator | Equal Earth |
+|---|---|---|
+| Africa | 10.2 | 22.2 |
+| Asia | 14.4 | 23.1 |
+| Europe | 31.1 | 17.1 |
+| North America | 34.6 | 18.1 |
+| Oceania | 3.3 | 6.3 |
+| South America | 6.4 | 13.2 |
+
+Which projection a choropleth should use and why (100 words max): (yahan baad mein likhenge)
+
+## Question 3
+
+Countries on the map with a change (2013 to 2023): 141
+
+Countries showing a fall: 57
+
+Largest rise: Nicaragua (+16.34 percentage points)
+
+Largest fall: Armenia (-13.32 percentage points)
+
+Focus country, Jordan: -5.08 percentage points
+
+Why the midpoint must be zero (80 words max): (yahan baad mein likhenge)
