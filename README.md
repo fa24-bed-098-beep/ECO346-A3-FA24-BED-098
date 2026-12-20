@@ -38,3 +38,8 @@ Focus country, Jordan: -5.08 percentage points
 
 Why the midpoint must be zero (80 words max): 
 The midpoint must be zero because zero means no change, so white should represent no change, with one colour for rises and another for falls. If the two sides of the scale are not equal in length, +5 and −5 would get colours of different darkness. This makes increases and decreases hard to compare fairly, so the map would be misleading and give a wrong impression.
+
+## Bonus
+Dorling cartogram: figures/fig4_dorling_bonus.svg
+
+The cartogram sizes each country by population instead of land area, so India, Pakistan and Bangladesh appear large, while Russia and Canada, which dominate the Question 1 map, shrink. It also shows that China has a very light colour (0.1% of GDP), while Pakistan (7.9) and Bangladesh (5.0) are dark, so remittances matter more to these economies. However, small countries and islands remain tiny and hard to see.
