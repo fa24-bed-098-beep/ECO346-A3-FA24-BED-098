@@ -22,8 +22,8 @@ Share of total area (Antarctica excluded), %:
 | Oceania | 3.3 | 6.3 |
 | South America | 6.4 | 13.2 |
 
-Which projection a choropleth should use and why (100 words max): (yahan baad mein likhenge)
-
+Which projection a choropleth should use and why 
+A choropleth map should use the Equal Earth projection because it preserves the relative area of countries and continents. Web Mercator makes areas near the poles look much larger. In my numbers, Africa takes 10.2% of total area in Web Mercator but 22.2% in Equal Earth, while Europe takes 31.1% in Web Mercator but only 17.1% in Equal Earth. Since a choropleth's colour covers area, this distortion gives high-latitude countries too much visual weight. Equal Earth gives a fairer comparison, so it is better for showing statistics through colour.
 ## Question 3
 
 Countries on the map with a change (2013 to 2023): 141
